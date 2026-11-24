@@ -138,11 +138,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1795431569,
-        "narHash": "sha256-OzkT58gw5bXrXWaJ78fcipfac6yeUnw5sY5YvkKfJDs=",
+        "lastModified": 1795511942,
+        "narHash": "sha256-ElA69aV4Waoh6t4N5u/yQA7HHXYzrk3fUVis6GkFmKc=",
         "owner": "ern775",
         "repo": "custom-nixpkgs",
-        "rev": "9665b4ffb0d8cbf3da9b321a87de5b118d0b8916",
+        "rev": "62221951d3f3a25fa6ad57a6bfef75bd7d38582b",
         "type": "github"
       },
       "original": {
@@ -660,11 +660,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1795428448,
-        "narHash": "sha256-N/9y7S2C+s5CvdMtMWEzfuxdVaWSLG5LUmXfjDasyV0=",
+        "lastModified": 1795501904,
+        "narHash": "sha256-NJKNS6ZcQYfMxQUd/44bjbA1SsKb4VAtL1UiZB0EZlE=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "c285b6846fa8a4b940f2ee89b365593e863a948d",
+        "rev": "b68b5d8b8ed6064839788b7e38460a5728055036",
         "type": "github"
       },
       "original": {
@@ -810,11 +810,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1795258312,
-        "narHash": "sha256-pLM4uV148b0eRALcfeaBoiw7K2M77XPihI0iNzxytAw=",
-        "rev": "94c3211b0ee8ba969a3f12eb4aff8ba0f72971dd",
+        "lastModified": 1795370043,
+        "narHash": "sha256-RThZ6/XvhVczW74iClJaGo9+fXjvfm5mvvzTy6hrcYU=",
+        "rev": "0dc498bfe49baeb18b0f9891e800b53bb2603193",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.14979.94c3211b0ee8/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15079.0dc498bfe49b/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -977,11 +977,11 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1795380300,
-        "narHash": "sha256-g6WR2tlbq29YFDSwLmrdubzqoJqvLn3/JaO6IyS8ieg=",
+        "lastModified": 1795492716,
+        "narHash": "sha256-+vTZs5YbbZfn7uiMzZ6lQONCO6jeBpA7AB1upRWIqao=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "30daf36c1e7729ac29fa787b48bc2af136689635",
+        "rev": "b912cad300073bc9bc49a5f9747a69896aa5101a",
         "type": "github"
       },
       "original": {
@@ -1097,11 +1097,11 @@
         "tinted-zed": "tinted-zed"
       },
       "locked": {
-        "lastModified": 1795038909,
-        "narHash": "sha256-u9VYWK6f9T8ZuMliRvX4LUuvJ/k5+6M5y35cZgsyJ8A=",
+        "lastModified": 1795479262,
+        "narHash": "sha256-bzTDA4xxj8+KNo/qWDgDGOKqfWWlH5GCkVw+e70HWu0=",
         "owner": "danth",
         "repo": "stylix",
-        "rev": "44aafe27b8b3427201dd53c6a464c196b6a956dd",
+        "rev": "926063673683f3ed4810ae3edac4d69df7adf42a",
         "type": "github"
       },
       "original": {
@@ -1279,11 +1279,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792831593,
-        "narHash": "sha256-bahQG/CokbqlxltIylXsK44FgE1BOULE4VH3pRBbegI=",
+        "lastModified": 1795440046,
+        "narHash": "sha256-h9OKonquglOJXC9N1ySuy/UogqocPh0zQ7vZ8OlWGP0=",
         "owner": "TUXOV",
         "repo": "hp-wmi-fan-and-backlight-control",
-        "rev": "f91f823a7cf524e84af26d5f58b04030db006df6",
+        "rev": "97572efc4409bd0d539157cdd0b422f3dd2eb7ca",
         "type": "github"
       },
       "original": {
