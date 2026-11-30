@@ -565,7 +565,7 @@ workspace "Dopamine"
 window-rule {
     match app-id=r#"^librewolf$"#
     open-on-workspace "Browser"
-    open-focused false
+    // open-focused false
     // on-xdg-activate "ignore"
 }
 
@@ -615,6 +615,7 @@ window-rule {
     match app-id=r#"^steam_app_"#
     match app-id=r#".exe$"#
     match app-id=r#"^com.factorio.Factorio$"#
+    match app-id=r#"^Slay the Spire 2$"#
 
     geometry-corner-radius 0
     border { off; }
@@ -634,7 +635,9 @@ window-rule {
     open-on-workspace "Game"
     open-floating true
     open-focused false
+    open-maximized-to-edges false
     // on-xdg-activate "ignore"
+    // default-column-width { proportion 0.25; }
 }
 
 window-rule {
@@ -696,7 +699,7 @@ window-rule {
 
 window-rule {
     match title=r#"^HoYoPlay$"#
-    match app-id=r#"^(xyz\.TOS\.Nero|org\.kde\.ark|net\.davidotek\.pupgui2)$"#
+    match app-id=r#"^(org\.kde\.ark|net\.davidotek\.pupgui2)$"#
     open-floating true
     open-maximized-to-edges false
 }

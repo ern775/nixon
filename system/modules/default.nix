@@ -39,5 +39,6 @@
     # ./mysql.nix
     # ./network.nix
     # ./pihole.nix
+    ./bamix.nix
   ];
 }

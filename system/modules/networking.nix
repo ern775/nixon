@@ -33,7 +33,10 @@
         7777
         8888
       ];
-      allowedUDPPorts = [ 7777 ];
+      allowedUDPPorts = [
+        7777
+        34197 # factorio
+      ];
       trustedInterfaces = [ "tailscale0" ];
     };
   };

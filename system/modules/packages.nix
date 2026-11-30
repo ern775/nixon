@@ -47,6 +47,7 @@ in
       # custom-nixpkgs.seanime-denshi
       custom-nixpkgs.seanime.denshi
       custom-nixpkgs.stoat-desktop
+      custom-nixpkgs.tack
       # ddgr
       devenv
       drawy
