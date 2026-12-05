@@ -86,6 +86,12 @@
         # "tracker.torrent.eu.org"
       ];
     };
+    oo7 = {
+      enable = true;
+    };
+  };
+  security.pam.services = {
+    sddm.oo7.enable = true;
   };
   systemd.services.zapret.serviceConfig = {
     RuntimeMaxSec = lib.mkForce "3h";

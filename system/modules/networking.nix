@@ -83,7 +83,33 @@
       ++ [ "network-online.target" ];
     wants = [ "network-online.target" ];
   };
+  networking.nftables.enable = true;
 
+  services.zapret2 = {
+    enable = true;
+    firewall = {
+      interfaces = [ "wlo1" ];
+      tcpPorts = [
+        80
+        443
+      ];
+      udpPorts = [ ];
+    };
+    profiles = {
+      gsb-https.parameters = [
+        "--filter-ssid=GSBWIFI"
+        "--filter-tcp=443"
+        "--payload=tls_client_hello"
+        "--lua-desync=multidisorder:pos=midsld:seqovl=midsld-1"
+      ];
+      gsb-http.parameters = [
+        "--filter-ssid=GSBWIFI"
+        "--filter-tcp=80"
+        "--payload=http_req"
+        "--lua-desync=multidisorder:pos=midsld:seqovl=midsld-1"
+      ];
+    };
+  };
   # services.open-webui = {
   #   enable = true;
   #   port = 8080;

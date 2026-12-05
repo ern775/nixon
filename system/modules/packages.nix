@@ -184,7 +184,10 @@ in
       "/share"
       "/share/zsh"
     ];
-    sessionVariables.NIXOS_OZONE_WL = "1";
+    sessionVariables = {
+      NIXOS_OZONE_WL = "1";
+      QT_QPA_PLATFORMTHEME = "kde";
+    };
   };
 
   # environment.etc."current-system-packages".text =

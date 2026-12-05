@@ -61,11 +61,21 @@
       '';
     };
     hardware.bolt.enable = true;
+    intel-lpmd = {
+      enable = false;
+      configOverrides = {
+        BalancedDef = 0;
+        PowersaverDef = 1;
+      };
+    };
+    cardwired = {
+      # enable = true;
+    };
   };
-  powerManagement = {
-    enable = true;
-    cpufreq.min = 400000;
-  };
+  # powerManagement = {
+  #   enable = true;
+  #   cpufreq.min = 400000;
+  # };
 
   services.udev.extraRules = ''
     SUBSYSTEM=="powercap", ACTION=="add|change", RUN+="${pkgs.coreutils}/bin/chmod -R o+r /sys%p"
