@@ -1,6 +1,7 @@
 { pkgs, ... }:
 {
   boot = {
+    initrd.prepend = [ ./acpi-rtd3.cpio ];
     loader = {
       systemd-boot.enable = true;
       efi.canTouchEfiVariables = true;
