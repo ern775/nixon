@@ -1,5 +1,6 @@
 [Added Associations]
 application/x-trash=dev.zed.Zed.desktop;org.kde.kwrite.desktop;
+text/html=librewolf.desktop;dev.zed.Zed.desktop;org.kde.kwrite.desktop;firefox.desktop;tor-browser.desktop;org.kde.kate.desktop;nvim.desktop;codium.desktop;code.desktop;vim.desktop;writer.desktop;okularApplication_txt.desktop;onlyoffice-desktopeditors.desktop;
 text/plain=dev.zed.Zed.desktop;org.kde.kwrite.desktop;org.kde.kate.desktop;nvim.desktop;codium.desktop;code.desktop;vim.desktop;writer.desktop;okularApplication_txt.desktop;onlyoffice-desktopeditors.desktop;
 
 [Default Applications]
@@ -26,7 +27,7 @@ image/jxl=org.kde.gwenview.desktop;
 image/png=org.kde.gwenview.desktop;
 image/webp=org.kde.gwenview.desktop;
 inode/directory=org.kde.dolphin.desktop;
-text/html=librewolf.desktop;brave-browser.desktop;firefox.desktop;com.brave.Browser.desktop;
+text/html=librewolf.desktop;
 text/markdown=dev.zed.Zed.desktop;org.kde.kate.desktop;codium.desktop;code.desktop;nvim.desktop;vim.desktop;
 text/plain=dev.zed.Zed.desktop;
 text/x-log=dev.zed.Zed.desktop;org.kde.kate.desktop;codium.desktop;code.desktop;nvim.desktop;vim.desktop;

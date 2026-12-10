@@ -26,7 +26,6 @@
       dynamicBoost.enable = false;
       open = true;
       nvidiaSettings = true;
-      # package = config.boot.kernelPackages.nvidiaPackages.stable;
       package = config.boot.kernelPackages.nvidiaPackages.stable;
       prime = {
         offload = {
@@ -69,7 +68,14 @@
       };
     };
     cardwired = {
-      # enable = true;
+      enable = false;
+      settings = {
+        auto_apply_gpu_state = true;
+        experimental_nvidia_block = true;
+        battery_auto_switch = true;
+        battery_auto_switch_mode = "smart";
+        external_display_auto_switch = true;
+      };
     };
   };
   # powerManagement = {

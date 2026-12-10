@@ -106,6 +106,7 @@ in
       # mindustry-wayland
       moonlight-qt
       mpv
+      mpvScripts.mpris
       # my-hp-wmi-control-panel-tui
       # ncdu
       neovim

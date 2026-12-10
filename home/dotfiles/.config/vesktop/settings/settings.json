@@ -716,6 +716,9 @@
         },
         "ExpressionManager": {
             "enabled": false
+        },
+        "BetterYouTubeEmbeds": {
+            "enabled": true
         }
     },
     "notifications": {
@@ -728,7 +731,7 @@
         "authenticated": false,
         "url": "https://api.vencord.dev/",
         "settingsSync": false,
-        "settingsSyncVersion": 1793338223128
+        "settingsSyncVersion": 1796804277063
     },
     "eagerPatches": false,
     "uiElements": {
@@ -736,5 +739,6 @@
         "messagePopoverButtons": {}
     },
     "windowsMaterial": "none",
-    "nativeTitleBar": false
+    "nativeTitleBar": false,
+    "disableBackgroundOptimization": true
 }
