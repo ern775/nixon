@@ -11,6 +11,6 @@ in
     "Steam/compatibilitytools.d/DW-Proton".source =
       link "${custom-nixpkgs.dw-proton}/share/Steam/compatibilitytools.d/DW-Proton";
     "Steam/compatibilitytools.d/Proton-CachyOS".source =
-      link "${custom-nixpkgs.proton-cachyos}/share/Steam/compatibilitytools.d/Proton-CachyOS";
+      link "${custom-nixpkgs.proton-cachyos}/share/Steam/compatibilitytools.d/Proton-CachyOS-x86_64-v3";
   };
 }

@@ -15,16 +15,42 @@ let
   h = x: "#${x}";
 
   font = {
-    mono = { name = "JetBrainsMono Nerd Font"; package = pkgs.nerd-fonts.jetbrains-mono; };
-    sans = { name = "Noto Sans"; package = pkgs.noto-fonts; };
-    serif = { name = "Noto Serif"; package = pkgs.noto-fonts; };
-    emoji = { name = "Noto Color Emoji"; package = pkgs.noto-fonts-color-emoji; };
+    mono = {
+      name = "JetBrainsMono Nerd Font";
+      package = pkgs.nerd-fonts.jetbrains-mono;
+    };
+    sans = {
+      name = "Noto Sans";
+      package = pkgs.noto-fonts;
+    };
+    serif = {
+      name = "Noto Serif";
+      package = pkgs.noto-fonts;
+    };
+    emoji = {
+      name = "Noto Color Emoji";
+      package = pkgs.noto-fonts-color-emoji;
+    };
     size = 10;
   };
 
   ansi = [
-    c.base00 c.base08 c.base0B c.base0A c.base0D c.base0E c.base0C c.base05
-    c.base03 c.base08 c.base0B c.base0A c.base0D c.base0E c.base0C c.base07
+    c.base00
+    c.base08
+    c.base0B
+    c.base0A
+    c.base0D
+    c.base0E
+    c.base0C
+    c.base05
+    c.base03
+    c.base08
+    c.base0B
+    c.base0A
+    c.base0D
+    c.base0E
+    c.base0C
+    c.base07
   ];
 
   gtkCss = ''
@@ -102,6 +128,7 @@ let
 in
 {
   home.pointerCursor = {
+    enable = true;
     name = "Bibata-Modern-Classic";
     package = pkgs.bibata-cursors;
     size = 20;
@@ -128,7 +155,10 @@ in
 
   gtk = {
     enable = true;
-    font = { inherit (font.sans) name package; size = font.size; };
+    font = {
+      inherit (font.sans) name package;
+      size = font.size;
+    };
     gtk3.extraCss = gtkCss;
     gtk4.extraCss = gtkCss;
     gtk3.extraConfig.gtk-application-prefer-dark-theme = 1;
@@ -142,13 +172,15 @@ in
     "*.background" = h c.base00;
     "*.cursorColor" = h c.base05;
     "Xft.dpi" = 96;
-  } // lib.listToAttrs (
-    lib.imap0 (i: v: lib.nameValuePair "*.color${toString i}" (h v)) ansi
-  );
+  }
+  // lib.listToAttrs (lib.imap0 (i: v: lib.nameValuePair "*.color${toString i}" (h v)) ansi);
 
   programs.kitty = {
     enable = true;
-    font = { inherit (font.mono) name package; size = font.size; };
+    font = {
+      inherit (font.mono) name package;
+      size = font.size;
+    };
     settings = {
       foreground = h c.base05;
       background = h c.base00;
@@ -178,9 +210,8 @@ in
       color19 = h c.base02;
       color20 = h c.base04;
       color21 = h c.base06;
-    } // lib.listToAttrs (
-      lib.imap0 (i: v: lib.nameValuePair "color${toString i}" (h v)) ansi
-    );
+    }
+    // lib.listToAttrs (lib.imap0 (i: v: lib.nameValuePair "color${toString i}" (h v)) ansi);
   };
 
   programs.alacritty = {
@@ -191,9 +222,18 @@ in
         size = font.size;
       };
       colors = {
-        primary = { background = h c.base00; foreground = h c.base05; };
-        cursor = { text = h c.base00; cursor = h c.base05; };
-        selection = { text = h c.base00; background = h c.base05; };
+        primary = {
+          background = h c.base00;
+          foreground = h c.base05;
+        };
+        cursor = {
+          text = h c.base00;
+          cursor = h c.base05;
+        };
+        selection = {
+          text = h c.base00;
+          background = h c.base05;
+        };
         normal = {
           black = h c.base00;
           red = h c.base08;
@@ -215,12 +255,30 @@ in
           white = h c.base07;
         };
         indexed_colors = [
-          { index = 16; color = h c.base09; }
-          { index = 17; color = h c.base0F; }
-          { index = 18; color = h c.base01; }
-          { index = 19; color = h c.base02; }
-          { index = 20; color = h c.base04; }
-          { index = 21; color = h c.base06; }
+          {
+            index = 16;
+            color = h c.base09;
+          }
+          {
+            index = 17;
+            color = h c.base0F;
+          }
+          {
+            index = 18;
+            color = h c.base01;
+          }
+          {
+            index = 19;
+            color = h c.base02;
+          }
+          {
+            index = 20;
+            color = h c.base04;
+          }
+          {
+            index = 21;
+            color = h c.base06;
+          }
         ];
       };
     };
