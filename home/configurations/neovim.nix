@@ -4,9 +4,9 @@
   ...
 }:
 {
-  # LazyVim ships its own colorscheme (tokyonight); skip stylix's neovim
-  # target so the two don't fight at startup.
-  stylix.targets.neovim.enable = false;
+  # # LazyVim ships its own colorscheme (tokyonight); skip stylix's neovim
+  # # target so the two don't fight at startup.
+  # stylix.targets.neovim.enable = false;
 
   programs.neovim = {
     enable = true;
