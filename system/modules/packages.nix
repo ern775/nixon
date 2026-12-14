@@ -43,6 +43,7 @@ in
       custom-nixpkgs.handbrake
       custom-nixpkgs.jdownloader2
       custom-nixpkgs.nero-umu
+      custom-nixpkgs.nixon-umu
       custom-nixpkgs.prismlauncher
       # custom-nixpkgs.seanime-denshi
       custom-nixpkgs.seanime.denshi

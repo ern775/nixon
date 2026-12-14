@@ -1,7 +1,10 @@
 [Added Associations]
+application/x-msdownload=xyz.TOS.Nero.desktop;protontricks-launch.desktop;
 application/x-trash=dev.zed.Zed.desktop;org.kde.kwrite.desktop;
 text/html=librewolf.desktop;dev.zed.Zed.desktop;org.kde.kwrite.desktop;firefox.desktop;tor-browser.desktop;org.kde.kate.desktop;nvim.desktop;codium.desktop;code.desktop;vim.desktop;writer.desktop;okularApplication_txt.desktop;onlyoffice-desktopeditors.desktop;
 text/plain=dev.zed.Zed.desktop;org.kde.kwrite.desktop;org.kde.kate.desktop;nvim.desktop;codium.desktop;code.desktop;vim.desktop;writer.desktop;okularApplication_txt.desktop;onlyoffice-desktopeditors.desktop;
+text/x-log=dev.zed.Zed.desktop;org.kde.kwrite.desktop;org.kde.kate.desktop;codium.desktop;code.desktop;nvim.desktop;vim.desktop;writer.desktop;okularApplication_txt.desktop;onlyoffice-desktopeditors.desktop;
+text/x-python=dev.zed.Zed.desktop;org.kde.kwrite.desktop;nvim.desktop;org.kde.kate.desktop;codium.desktop;code.desktop;vim.desktop;writer.desktop;okularApplication_txt.desktop;onlyoffice-desktopeditors.desktop;
 
 [Default Applications]
 application/msword=onlyoffice-desktopeditors.desktop;writer.desktop;
@@ -11,6 +14,7 @@ application/vnd.openxmlformats-officedocument.spreadsheetml.sheet=onlyoffice-des
 application/vnd.openxmlformats-officedocument.wordprocessingml.document=onlyoffice-desktopeditors.desktop;writer.desktop;
 application/x-bat=dev.zed.Zed.desktop;org.kde.kate.desktop;codium.desktop;code.desktop;nvim.desktop;vim.desktop;
 application/x-designer=dev.zed.Zed.desktop;org.kde.kate.desktop;codium.desktop;code.desktop;nvim.desktop;vim.desktop;
+application/x-msdownload=xyz.TOS.Nero.desktop;
 application/x-trash=dev.zed.Zed.desktop;
 application/xml=dev.zed.Zed.desktop;org.kde.kate.desktop;codium.desktop;code.desktop;nvim.desktop;vim.desktop;
 application/zip=org.kde.ark.desktop;
@@ -30,8 +34,9 @@ inode/directory=org.kde.dolphin.desktop;
 text/html=librewolf.desktop;
 text/markdown=dev.zed.Zed.desktop;org.kde.kate.desktop;codium.desktop;code.desktop;nvim.desktop;vim.desktop;
 text/plain=dev.zed.Zed.desktop;
-text/x-log=dev.zed.Zed.desktop;org.kde.kate.desktop;codium.desktop;code.desktop;nvim.desktop;vim.desktop;
+text/x-log=dev.zed.Zed.desktop;
 text/x-ms-regedit=dev.zed.Zed.desktop;org.kde.kate.desktop;codium.desktop;code.desktop;nvim.desktop;vim.desktop;
+text/x-python=dev.zed.Zed.desktop;
 video/3gp=mpv.desktop;vlc.desktop;
 video/avi=mpv.desktop;vlc.desktop;
 video/mp4=mpv.desktop;vlc.desktop;

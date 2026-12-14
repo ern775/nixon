@@ -616,6 +616,7 @@ window-rule {
     match app-id=r#".exe$"#
     match app-id=r#"^com.factorio.Factorio$"#
     match app-id=r#"^Slay the Spire 2$"#
+    match app-id=r#"^Hollow Knight Silksong$"#
 
     geometry-corner-radius 0
     border { off; }
@@ -642,6 +643,7 @@ window-rule {
 
 window-rule {
     match app-id=r#"^steam$"#
+    exclude title=r#"^notificationtoasts_\d+_desktop$"#
     open-on-workspace "Steam"
     open-focused false
     open-maximized-to-edges false
@@ -656,6 +658,11 @@ window-rule {
 window-rule {
     match app-id=r#"^steam$"# title=r#"^Friends List$"#
     default-column-width { proportion 0.25; }
+}
+
+window-rule {
+    match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
+    default-floating-position x=10 y=10 relative-to="bottom-right"
 }
 
 window-rule {

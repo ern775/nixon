@@ -140,11 +140,11 @@
         "tack": "tack"
       },
       "locked": {
-        "lastModified": 1797238183,
-        "narHash": "sha256-Ai9jCwd3vqpokqwIRljtBbYfJ+zzjMhWDfIn56J3JaY=",
+        "lastModified": 1797253097,
+        "narHash": "sha256-GzuCHprJggWhJfmIGlmcCAPRj7hfW7VVgtOuZ99iAwA=",
         "owner": "ern775",
         "repo": "custom-nixpkgs",
-        "rev": "46f402b1b9683a0cd71070961839e9c83d85ceb3",
+        "rev": "46b7705834d551b6954c9e5d664f432fab60fd65",
         "type": "github"
       },
       "original": {
@@ -1081,11 +1081,11 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1797210107,
-        "narHash": "sha256-uu5kOpVL/OS31vIzvd5wbDvdzJjIDEBEzEYIvxVEez4=",
+        "lastModified": 1797248769,
+        "narHash": "sha256-VOE7TM1LVsnM85iXPA9lpzvesOmuboHinIRg7Z5JDgM=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "a7117a5f49069c0f539a000b96eadbd76d655309",
+        "rev": "1382918e34d21b41b32b521666b40a0d8fdd41b9",
         "type": "github"
       },
       "original": {

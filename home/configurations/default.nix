@@ -7,6 +7,7 @@
     # ./kitty.nix
     ./librewolf.nix
     ./neovim.nix
+    ./proton.nix
     # ./qt.nix
     ./stylix.nix
     ./vesktop.nix
